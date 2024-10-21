@@ -16,14 +16,10 @@ From the project's root folder, and having cross-compile binaries on path:
 
 ### ARM Trusted Firmware
 ```shell
-make CROSS_COMPILE=arm-none-eabi- A53_BOOTLOADER=fip.s32
+make CROSS_COMPILE=arm-none-eabi- A53_BOOTLOADER=bl2_w_dtb.s32
 ```
-Above commands will generate `fip.s32.m7` file which has to be placed on SDCard instead of
-usual `fip.s32`.
-
->**Note**
-> Don't forget to leave some space for this bootloader when compiling A-TF. This is usually done
-> using **FIP_OFFSET_DELTA=0x2000** compilation parameter.
+Above commands will generate `bl2_w_dtb.s32.m7` file which has to be placed on SDCard instead of
+usual `bl2_w_dtb.s32`.
 
 ## Other build options
 
